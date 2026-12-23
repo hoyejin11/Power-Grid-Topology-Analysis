@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_3819388cf43076cf942be2b23c5a04b5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_3819388cf43076cf942be2b23c5a04b5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_3819388cf43076cf942be2b23c5a04b5 = L.map(
+                "map_3819388cf43076cf942be2b23c5a04b5",
+                {
+                    center: [40.4168, -3.7038],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7198ae9fc289afb1a1613d4c5b63b51e = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7198ae9fc289afb1a1613d4c5b63b51e.addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+            var circle_marker_cf8a73e641c41501c5d509bc93340ca5 = L.circleMarker(
+                [42.1799, -3.43],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.327424400417103, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_fcab81fd169743d4e70de5aa0a91a719 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66b8fff7bf522697c31cd057a1a16059 = $(`<div id="html_66b8fff7bf522697c31cd057a1a16059" style="width: 100.0%; height: 100.0%;">Castilla y León_wind (위도: 42.18, 경도: -3.43), 발전량 :22.60</div>`)[0];
+                popup_fcab81fd169743d4e70de5aa0a91a719.setContent(html_66b8fff7bf522697c31cd057a1a16059);
+            
+        
+
+        circle_marker_cf8a73e641c41501c5d509bc93340ca5.bindPopup(popup_fcab81fd169743d4e70de5aa0a91a719)
+        ;
+
+        
+    
+    
+            var circle_marker_0a015c718d5936be5f4b6ee42d23264a = L.circleMarker(
+                [41.7278, -1.4033],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.254663422546635, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_7f0ffdaa26cc9e278db8992da504f7c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b98fb6645a08ca3c1438cc107525491 = $(`<div id="html_3b98fb6645a08ca3c1438cc107525491" style="width: 100.0%; height: 100.0%;">Aragon_wind (위도: 41.73, 경도: -1.40), 발전량 :17.60</div>`)[0];
+                popup_7f0ffdaa26cc9e278db8992da504f7c9.setContent(html_3b98fb6645a08ca3c1438cc107525491);
+            
+        
+
+        circle_marker_0a015c718d5936be5f4b6ee42d23264a.bindPopup(popup_7f0ffdaa26cc9e278db8992da504f7c9)
+        ;
+
+        
+    
+    
+            var circle_marker_2c636c9e7da64dcfab9e1c9e55fcae7a = L.circleMarker(
+                [39.8567, -4.0244],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.467014250955858, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_eb3f57380482ebd214898ced490ce924 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bfecb91c326b8e51eb3449d963bd2b0 = $(`<div id="html_2bfecb91c326b8e51eb3449d963bd2b0" style="width: 100.0%; height: 100.0%;">Castilla La Mancha_wind (위도: 39.86, 경도: -4.02), 발전량 :15.70</div>`)[0];
+                popup_eb3f57380482ebd214898ced490ce924.setContent(html_2bfecb91c326b8e51eb3449d963bd2b0);
+            
+        
+
+        circle_marker_2c636c9e7da64dcfab9e1c9e55fcae7a.bindPopup(popup_eb3f57380482ebd214898ced490ce924)
+        ;
+
+        
+    
+    
+            var circle_marker_5e934e1491212f0d97ee841b4bc40aef = L.circleMarker(
+                [43.086, -8.5408],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.05753678600394, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_69f68c0d1485bb9f59d97ee168dbec29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0759f9349255215de8a28ee1a52e3bd9 = $(`<div id="html_0759f9349255215de8a28ee1a52e3bd9" style="width: 100.0%; height: 100.0%;">Galicia_wind (위도: 43.09, 경도: -8.54), 발전량 :12.30</div>`)[0];
+                popup_69f68c0d1485bb9f59d97ee168dbec29.setContent(html_0759f9349255215de8a28ee1a52e3bd9);
+            
+        
+
+        circle_marker_5e934e1491212f0d97ee841b4bc40aef.bindPopup(popup_69f68c0d1485bb9f59d97ee168dbec29)
+        ;
+
+        
+    
+    
+            var circle_marker_8cd58ecf27b2616cdf347173baa3b680 = L.circleMarker(
+                [36.0149, -5.5964],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.684439809987257, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_c89ad02169221d141d936c24873ca6bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d30e80dec44ce5941ee1414420fe383f = $(`<div id="html_d30e80dec44ce5941ee1414420fe383f" style="width: 100.0%; height: 100.0%;">Andalucia_wind (위도: 36.01, 경도: -5.60), 발전량 :11.40</div>`)[0];
+                popup_c89ad02169221d141d936c24873ca6bc.setContent(html_d30e80dec44ce5941ee1414420fe383f);
+            
+        
+
+        circle_marker_8cd58ecf27b2616cdf347173baa3b680.bindPopup(popup_c89ad02169221d141d936c24873ca6bc)
+        ;
+
+        
+    
+    
+            var circle_marker_59952e3ffb11c16019532c0e47ce1e7f = L.circleMarker(
+                [42.074, -1.4726],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.948395319198239, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_31584fce63ab96df8e716f1f897f390d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eadb0cd382c16a29e5b1eec82851bd20 = $(`<div id="html_eadb0cd382c16a29e5b1eec82851bd20" style="width: 100.0%; height: 100.0%;">Navarra_wind (위도: 42.07, 경도: -1.47), 발전량 :4.80</div>`)[0];
+                popup_31584fce63ab96df8e716f1f897f390d.setContent(html_eadb0cd382c16a29e5b1eec82851bd20);
+            
+        
+
+        circle_marker_59952e3ffb11c16019532c0e47ce1e7f.bindPopup(popup_31584fce63ab96df8e716f1f897f390d)
+        ;
+
+        
+    
+    
+            var circle_marker_afebf497cadd41d7860da31e186b348c = L.circleMarker(
+                [40.8667, 0.7167],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.782574440968602, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_b051c5d03ed8552787e261dcbbc9a292 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7bed04324872d093145517534e27773c = $(`<div id="html_7bed04324872d093145517534e27773c" style="width: 100.0%; height: 100.0%;">Cataluña_wind (위도: 40.87, 경도: 0.72), 발전량 :4.40</div>`)[0];
+                popup_b051c5d03ed8552787e261dcbbc9a292.setContent(html_7bed04324872d093145517534e27773c);
+            
+        
+
+        circle_marker_afebf497cadd41d7860da31e186b348c.bindPopup(popup_b051c5d03ed8552787e261dcbbc9a292)
+        ;
+
+        
+    
+    
+            var circle_marker_f7b67b0d1c4b09f666713359a97021e8 = L.circleMarker(
+                [39.1601, -1.1428],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.575298343181555, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_a51adda7bdb8b2f0fa2a5d482e8c3955 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_801b91bd0e827db38f1cbdc38a7cdb63 = $(`<div id="html_801b91bd0e827db38f1cbdc38a7cdb63" style="width: 100.0%; height: 100.0%;">Comunidad Valenciana_wind (위도: 39.16, 경도: -1.14), 발전량 :3.90</div>`)[0];
+                popup_a51adda7bdb8b2f0fa2a5d482e8c3955.setContent(html_801b91bd0e827db38f1cbdc38a7cdb63);
+            
+        
+
+        circle_marker_f7b67b0d1c4b09f666713359a97021e8.bindPopup(popup_a51adda7bdb8b2f0fa2a5d482e8c3955)
+        ;
+
+        
+    
+    
+            var circle_marker_c09091005006173e1db07aebaab98f7d = L.circleMarker(
+                [43.4712, -6.3089],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.870559610705596, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_52a078e32cbb25f56842c855ebe56340 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11bc763fbff55e32f6ffb19be500e37a = $(`<div id="html_11bc763fbff55e32f6ffb19be500e37a" style="width: 100.0%; height: 100.0%;">Asturias_wind (위도: 43.47, 경도: -6.31), 발전량 :2.20</div>`)[0];
+                popup_52a078e32cbb25f56842c855ebe56340.setContent(html_11bc763fbff55e32f6ffb19be500e37a);
+            
+        
+
+        circle_marker_c09091005006173e1db07aebaab98f7d.bindPopup(popup_52a078e32cbb25f56842c855ebe56340)
+        ;
+
+        
+    
+    
+            var circle_marker_6614cab883cc161602ade3f1419ae2cd = L.circleMarker(
+                [27.9339, -15.3923],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.787649171590777, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_5dbe7792796bab57cf25ae19ff6819a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1be7d3574826ab68cfff39ab4a82a145 = $(`<div id="html_1be7d3574826ab68cfff39ab4a82a145" style="width: 100.0%; height: 100.0%;">Islas Canarias_wind (위도: 27.93, 경도: -15.39), 발전량 :2.00</div>`)[0];
+                popup_5dbe7792796bab57cf25ae19ff6819a8.setContent(html_1be7d3574826ab68cfff39ab4a82a145);
+            
+        
+
+        circle_marker_6614cab883cc161602ade3f1419ae2cd.bindPopup(popup_5dbe7792796bab57cf25ae19ff6819a8)
+        ;
+
+        
+    
+    
+            var circle_marker_8a29610c757abab083b6c5ca28c1c23d = L.circleMarker(
+                [42.1481, -2.1966],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.538917854246321, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_15b1a8f13febfe8f3f8c3a120be27d5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9255096459f5a2abe52090be99be25e = $(`<div id="html_c9255096459f5a2abe52090be99be25e" style="width: 100.0%; height: 100.0%;">La Rioja_wind (위도: 42.15, 경도: -2.20), 발전량 :1.40</div>`)[0];
+                popup_15b1a8f13febfe8f3f8c3a120be27d5b.setContent(html_c9255096459f5a2abe52090be99be25e);
+            
+        
+
+        circle_marker_8a29610c757abab083b6c5ca28c1c23d.bindPopup(popup_15b1a8f13febfe8f3f8c3a120be27d5b)
+        ;
+
+        
+    
+    
+            var circle_marker_2cbd08bab8c444724817a831e925d127 = L.circleMarker(
+                [38.6137, -1.1147],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.2901865369018655, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_319a0dd756d96e86a2a9c72487b44db8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d01cb7af42b08eadcb56ebba83cb6b76 = $(`<div id="html_d01cb7af42b08eadcb56ebba83cb6b76" style="width: 100.0%; height: 100.0%;">Murcia_wind (위도: 38.61, 경도: -1.11), 발전량 :0.80</div>`)[0];
+                popup_319a0dd756d96e86a2a9c72487b44db8.setContent(html_d01cb7af42b08eadcb56ebba83cb6b76);
+            
+        
+
+        circle_marker_2cbd08bab8c444724817a831e925d127.bindPopup(popup_319a0dd756d96e86a2a9c72487b44db8)
+        ;
+
+        
+    
+    
+            var circle_marker_8d82675469b542aabf17741262438ed8 = L.circleMarker(
+                [42.798, -2.9041],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.1658208782296375, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_b0a710caea79f8e2f93b41add4cb4f31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36ece3fe372ebe7ca64f07d8ec48cbf5 = $(`<div id="html_36ece3fe372ebe7ca64f07d8ec48cbf5" style="width: 100.0%; height: 100.0%;">País Vasco_wind (위도: 42.80, 경도: -2.90), 발전량 :0.50</div>`)[0];
+                popup_b0a710caea79f8e2f93b41add4cb4f31.setContent(html_36ece3fe372ebe7ca64f07d8ec48cbf5);
+            
+        
+
+        circle_marker_8d82675469b542aabf17741262438ed8.bindPopup(popup_b0a710caea79f8e2f93b41add4cb4f31)
+        ;
+
+        
+    
+    
+            var circle_marker_cdc6ec061e5a028a1870c68f66eb07c4 = L.circleMarker(
+                [38.9191, -6.3408],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.082910439114818, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_4c36b80cc7f355c8da21a925cf729447 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83275104982d8af7d68b6707c67bb12f = $(`<div id="html_83275104982d8af7d68b6707c67bb12f" style="width: 100.0%; height: 100.0%;">Extremadura_wind (위도: 38.92, 경도: -6.34), 발전량 :0.30</div>`)[0];
+                popup_4c36b80cc7f355c8da21a925cf729447.setContent(html_83275104982d8af7d68b6707c67bb12f);
+            
+        
+
+        circle_marker_cdc6ec061e5a028a1870c68f66eb07c4.bindPopup(popup_4c36b80cc7f355c8da21a925cf729447)
+        ;
+
+        
+    
+    
+            var circle_marker_cae48d49aada131dac647b4a2e2d09fc = L.circleMarker(
+                [43.1448, -3.4958],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_0884fd902690da0da9fff75e553b516a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1c83a256cf51956627e6c58e13ebfe4 = $(`<div id="html_a1c83a256cf51956627e6c58e13ebfe4" style="width: 100.0%; height: 100.0%;">Cantabria_wind (위도: 43.14, 경도: -3.50), 발전량 :0.10</div>`)[0];
+                popup_0884fd902690da0da9fff75e553b516a.setContent(html_a1c83a256cf51956627e6c58e13ebfe4);
+            
+        
+
+        circle_marker_cae48d49aada131dac647b4a2e2d09fc.bindPopup(popup_0884fd902690da0da9fff75e553b516a)
+        ;
+
+        
+    
+    
+            var circle_marker_2225507f7c37aa053e14ae560860adb7 = L.circleMarker(
+                [37.4167, -6.2889],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.446298227320126, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_b548568f585084adefc656fb4f920472 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_033fb00826ecaf841a0f263c0646fab1 = $(`<div id="html_033fb00826ecaf841a0f263c0646fab1" style="width: 100.0%; height: 100.0%;">Andalucia (위도: 37.42, 경도: -6.29), 발전량 :24.30</div>`)[0];
+                popup_b548568f585084adefc656fb4f920472.setContent(html_033fb00826ecaf841a0f263c0646fab1);
+            
+        
+
+        circle_marker_2225507f7c37aa053e14ae560860adb7.bindPopup(popup_b548568f585084adefc656fb4f920472)
+        ;
+
+        
+    
+    
+            var circle_marker_6e3c1fb1c83ca422bb9dc21081edcfdc = L.circleMarker(
+                [38.8333, -6.0167],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.446298227320126, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_824d2243be8771493386bf23109f3f4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24893acbf61a366d1ffccb81a7f97fd3 = $(`<div id="html_24893acbf61a366d1ffccb81a7f97fd3" style="width: 100.0%; height: 100.0%;">Extremadura (위도: 38.83, 경도: -6.02), 발전량 :24.30</div>`)[0];
+                popup_824d2243be8771493386bf23109f3f4d.setContent(html_24893acbf61a366d1ffccb81a7f97fd3);
+            
+        
+
+        circle_marker_6e3c1fb1c83ca422bb9dc21081edcfdc.bindPopup(popup_824d2243be8771493386bf23109f3f4d)
+        ;
+
+        
+    
+    
+            var circle_marker_5a8483430d82cf0a45c43f6d36c5855a = L.circleMarker(
+                [39.99, -3.8596],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.147239290238627, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_7cf0e9194142ccb9f7112f469bbc7c11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67c8c9a7241ac72afe40377962d5ad97 = $(`<div id="html_67c8c9a7241ac72afe40377962d5ad97" style="width: 100.0%; height: 100.0%;">Castilla La Mancha (위도: 39.99, 경도: -3.86), 발전량 :22.20</div>`)[0];
+                popup_7cf0e9194142ccb9f7112f469bbc7c11.setContent(html_67c8c9a7241ac72afe40377962d5ad97);
+            
+        
+
+        circle_marker_5a8483430d82cf0a45c43f6d36c5855a.bindPopup(popup_7cf0e9194142ccb9f7112f469bbc7c11)
+        ;
+
+        
+    
+    
+            var circle_marker_6e633f400c0b96b1111eb564894f3bc1 = L.circleMarker(
+                [41.5333, -4.6833],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.2389584536233516, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_4aaa357ecaa9b3f2f0a34bab86ecec38 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_386b099844fa44b4825bd1f9d20133e4 = $(`<div id="html_386b099844fa44b4825bd1f9d20133e4" style="width: 100.0%; height: 100.0%;">Castilla y León (위도: 41.53, 경도: -4.68), 발전량 :8.80</div>`)[0];
+                popup_4aaa357ecaa9b3f2f0a34bab86ecec38.setContent(html_386b099844fa44b4825bd1f9d20133e4);
+            
+        
+
+        circle_marker_6e633f400c0b96b1111eb564894f3bc1.bindPopup(popup_4aaa357ecaa9b3f2f0a34bab86ecec38)
+        ;
+
+        
+    
+    
+            var circle_marker_cf292353ee8593aa0c0a51a92460ebb1 = L.circleMarker(
+                [41.1374, -0.6385],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.224717551857565, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_452557d8c4ad371a5689e796caaff464 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_953f54c7f198e32378be59b639448529 = $(`<div id="html_953f54c7f198e32378be59b639448529" style="width: 100.0%; height: 100.0%;">Aragon (위도: 41.14, 경도: -0.64), 발전량 :8.70</div>`)[0];
+                popup_452557d8c4ad371a5689e796caaff464.setContent(html_953f54c7f198e32378be59b639448529);
+            
+        
+
+        circle_marker_cf292353ee8593aa0c0a51a92460ebb1.bindPopup(popup_452557d8c4ad371a5689e796caaff464)
+        ;
+
+        
+    
+    
+            var circle_marker_ea27b6b39e11b9b5991171907baf8f4f = L.circleMarker(
+                [37.892, -1.132],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.769008695352425, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_370fb411786d872340e19088c77ed85d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e0a80c8789757e7b9fbb958612d412d = $(`<div id="html_7e0a80c8789757e7b9fbb958612d412d" style="width: 100.0%; height: 100.0%;">Murcia (위도: 37.89, 경도: -1.13), 발전량 :5.50</div>`)[0];
+                popup_370fb411786d872340e19088c77ed85d.setContent(html_7e0a80c8789757e7b9fbb958612d412d);
+            
+        
+
+        circle_marker_ea27b6b39e11b9b5991171907baf8f4f.bindPopup(popup_370fb411786d872340e19088c77ed85d)
+        ;
+
+        
+    
+    
+            var circle_marker_5eab2600bb5925cfb21e69b079932510 = L.circleMarker(
+                [39.4667, -0.37],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.199372624720999, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_1a0584a4b9c60aba34d0fd2b63070bad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0ec81cdc640e387d99d4d2ecbb4376e = $(`<div id="html_a0ec81cdc640e387d99d4d2ecbb4376e" style="width: 100.0%; height: 100.0%;">Comunidad Valenciana (위도: 39.47, 경도: -0.37), 발전량 :1.50</div>`)[0];
+                popup_1a0584a4b9c60aba34d0fd2b63070bad.setContent(html_a0ec81cdc640e387d99d4d2ecbb4376e);
+            
+        
+
+        circle_marker_5eab2600bb5925cfb21e69b079932510.bindPopup(popup_1a0584a4b9c60aba34d0fd2b63070bad)
+        ;
+
+        
+    
+    
+            var circle_marker_f8740799c9c45ff8811c68341367682e = L.circleMarker(
+                [41.5, 1.8],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.156649919423642, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_29daecdb7108b6a64e133fe4d71a2e52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_770ff33c68e339158a825aa241c5d2f5 = $(`<div id="html_770ff33c68e339158a825aa241c5d2f5" style="width: 100.0%; height: 100.0%;">Cataluña (위도: 41.50, 경도: 1.80), 발전량 :1.20</div>`)[0];
+                popup_29daecdb7108b6a64e133fe4d71a2e52.setContent(html_770ff33c68e339158a825aa241c5d2f5);
+            
+        
+
+        circle_marker_f8740799c9c45ff8811c68341367682e.bindPopup(popup_29daecdb7108b6a64e133fe4d71a2e52)
+        ;
+
+        
+    
+    
+            var circle_marker_38c9f159984a5a25d2a584c8bddd53a8 = L.circleMarker(
+                [39.5833, 2.8],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.128168115892071, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_82fa1edb7e78172bd8ba1405d6c7b000 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f39dfed84254d5a14549fb777a837fe = $(`<div id="html_3f39dfed84254d5a14549fb777a837fe" style="width: 100.0%; height: 100.0%;">Islas Baleares (위도: 39.58, 경도: 2.80), 발전량 :1.00</div>`)[0];
+                popup_82fa1edb7e78172bd8ba1405d6c7b000.setContent(html_3f39dfed84254d5a14549fb777a837fe);
+            
+        
+
+        circle_marker_38c9f159984a5a25d2a584c8bddd53a8.bindPopup(popup_82fa1edb7e78172bd8ba1405d6c7b000)
+        ;
+
+        
+    
+    
+            var circle_marker_f9e6ac0b3c37cebdfe84b5ce63d8fb00 = L.circleMarker(
+                [27.915, -15.48],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.113927214126285, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_848367dbaa6d2b39614c69aab885d0c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_978576b9c86b69d3d25de9fd5d39ccac = $(`<div id="html_978576b9c86b69d3d25de9fd5d39ccac" style="width: 100.0%; height: 100.0%;">Islas Canarias (위도: 27.91, 경도: -15.48), 발전량 :0.90</div>`)[0];
+                popup_848367dbaa6d2b39614c69aab885d0c5.setContent(html_978576b9c86b69d3d25de9fd5d39ccac);
+            
+        
+
+        circle_marker_f9e6ac0b3c37cebdfe84b5ce63d8fb00.bindPopup(popup_848367dbaa6d2b39614c69aab885d0c5)
+        ;
+
+        
+    
+    
+            var circle_marker_18548bd0c3509b62d280b88888b53150 = L.circleMarker(
+                [42.6, -1.2904],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.085445410594714, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_8f0f10e8d8691d8616a4ef37789d63f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f76bf79b1a7f6d233fea63c5b5cbfbdc = $(`<div id="html_f76bf79b1a7f6d233fea63c5b5cbfbdc" style="width: 100.0%; height: 100.0%;">Navarra (위도: 42.60, 경도: -1.29), 발전량 :0.70</div>`)[0];
+                popup_8f0f10e8d8691d8616a4ef37789d63f9.setContent(html_f76bf79b1a7f6d233fea63c5b5cbfbdc);
+            
+        
+
+        circle_marker_18548bd0c3509b62d280b88888b53150.bindPopup(popup_8f0f10e8d8691d8616a4ef37789d63f9)
+        ;
+
+        
+    
+    
+            var circle_marker_1be89841ad16d2dafd69496373ca6d73 = L.circleMarker(
+                [42.4283, -2.4828],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.028481803531571, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_60f9f759ab0fb37a3abea92b9621fad8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca5549df5c1cf78809b1b038dffe957e = $(`<div id="html_ca5549df5c1cf78809b1b038dffe957e" style="width: 100.0%; height: 100.0%;">La Rioja (위도: 42.43, 경도: -2.48), 발전량 :0.30</div>`)[0];
+                popup_60f9f759ab0fb37a3abea92b9621fad8.setContent(html_ca5549df5c1cf78809b1b038dffe957e);
+            
+        
+
+        circle_marker_1be89841ad16d2dafd69496373ca6d73.bindPopup(popup_60f9f759ab0fb37a3abea92b9621fad8)
+        ;
+
+        
+    
+    
+            var circle_marker_ad7d027bb0ee9af8a9f652f90a1e25bf = L.circleMarker(
+                [40.4167, -3.7],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.014240901765786, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_435f0a492af30a2531b8f1398a0c323a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cb2283e72a11793b9bd2929970fc1d3 = $(`<div id="html_1cb2283e72a11793b9bd2929970fc1d3" style="width: 100.0%; height: 100.0%;">Madrid (위도: 40.42, 경도: -3.70), 발전량 :0.20</div>`)[0];
+                popup_435f0a492af30a2531b8f1398a0c323a.setContent(html_1cb2283e72a11793b9bd2929970fc1d3);
+            
+        
+
+        circle_marker_ad7d027bb0ee9af8a9f652f90a1e25bf.bindPopup(popup_435f0a492af30a2531b8f1398a0c323a)
+        ;
+
+        
+    
+    
+            var circle_marker_4c0121a3c7c2bba0c85a07ed08f3645c = L.circleMarker(
+                [43.1833, -2.25],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.014240901765786, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_931327b43d45d5a58bd121b6080284d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fd62a48f22306f3320e236f478a6ebf = $(`<div id="html_2fd62a48f22306f3320e236f478a6ebf" style="width: 100.0%; height: 100.0%;">País Vasco (위도: 43.18, 경도: -2.25), 발전량 :0.20</div>`)[0];
+                popup_931327b43d45d5a58bd121b6080284d6.setContent(html_2fd62a48f22306f3320e236f478a6ebf);
+            
+        
+
+        circle_marker_4c0121a3c7c2bba0c85a07ed08f3645c.bindPopup(popup_931327b43d45d5a58bd121b6080284d6)
+        ;
+
+        
+    
+    
+            var circle_marker_f4b4b393f7a8ea0c80311a886b0c1474 = L.circleMarker(
+                [42.8806, -8.5445],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_5f364a7991c743ce5b1c260fe8c8b642 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05e16949a2da9a58b9bc4cda74168db0 = $(`<div id="html_05e16949a2da9a58b9bc4cda74168db0" style="width: 100.0%; height: 100.0%;">Galicia (위도: 42.88, 경도: -8.54), 발전량 :0.10</div>`)[0];
+                popup_5f364a7991c743ce5b1c260fe8c8b642.setContent(html_05e16949a2da9a58b9bc4cda74168db0);
+            
+        
+
+        circle_marker_f4b4b393f7a8ea0c80311a886b0c1474.bindPopup(popup_5f364a7991c743ce5b1c260fe8c8b642)
+        ;
+
+        
+    
+    
+            var circle_marker_6af146d0be24aad3950510b83995dafc = L.circleMarker(
+                [41.5647, -6.6417],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.226277372262774, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_93f459a73856c9bc8e069b3346664cb1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be94a76aa72f48e59593a0ccde066295 = $(`<div id="html_be94a76aa72f48e59593a0ccde066295" style="width: 100.0%; height: 100.0%;">Castilla y León_water (위도: 41.56, 경도: -6.64), 발전량 :25.70</div>`)[0];
+                popup_93f459a73856c9bc8e069b3346664cb1.setContent(html_be94a76aa72f48e59593a0ccde066295);
+            
+        
+
+        circle_marker_6af146d0be24aad3950510b83995dafc.bindPopup(popup_93f459a73856c9bc8e069b3346664cb1)
+        ;
+
+        
+    
+    
+            var circle_marker_a26f8366d9b306b1ad9cde3e8efcf332 = L.circleMarker(
+                [42.627221, -7.908],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.888437615382431, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_a1908373abbd441ff5f3e8b6801bb414 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5169b73dd05e12c56e967dfb6f5cf6f5 = $(`<div id="html_5169b73dd05e12c56e967dfb6f5cf6f5" style="width: 100.0%; height: 100.0%;">Galicia_water (위도: 42.63, 경도: -7.91), 발전량 :21.80</div>`)[0];
+                popup_a1908373abbd441ff5f3e8b6801bb414.setContent(html_5169b73dd05e12c56e967dfb6f5cf6f5);
+            
+        
+
+        circle_marker_a26f8366d9b306b1ad9cde3e8efcf332.bindPopup(popup_a1908373abbd441ff5f3e8b6801bb414)
+        ;
+
+        
+    
+    
+            var circle_marker_731d836111db93826742440cc1ac2645 = L.circleMarker(
+                [39.7647, -6.886389],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.152120196540658, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_dface00e6dd14b06cd6ec478f77505d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9068d904ab387b54c222386fd06d57fd = $(`<div id="html_9068d904ab387b54c222386fd06d57fd" style="width: 100.0%; height: 100.0%;">Extremadura_water (위도: 39.76, 경도: -6.89), 발전량 :13.30</div>`)[0];
+                popup_dface00e6dd14b06cd6ec478f77505d9.setContent(html_9068d904ab387b54c222386fd06d57fd);
+            
+        
+
+        circle_marker_731d836111db93826742440cc1ac2645.bindPopup(popup_dface00e6dd14b06cd6ec478f77505d9)
+        ;
+
+        
+    
+    
+            var circle_marker_8e6ea522a442d8e9aeb12509e3d4b83a = L.circleMarker(
+                [41.379167, 0.324444],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.970206481297396, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_44ef1e864d8d64eee569659b2dee9aab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46aeb675950d1c7eb51cca83797c2056 = $(`<div id="html_46aeb675950d1c7eb51cca83797c2056" style="width: 100.0%; height: 100.0%;">Cataluña_water (위도: 41.38, 경도: 0.32), 발전량 :11.20</div>`)[0];
+                popup_44ef1e864d8d64eee569659b2dee9aab.setContent(html_46aeb675950d1c7eb51cca83797c2056);
+            
+        
+
+        circle_marker_8e6ea522a442d8e9aeb12509e3d4b83a.bindPopup(popup_44ef1e864d8d64eee569659b2dee9aab)
+        ;
+
+        
+    
+    
+            var circle_marker_0a215c5f1f809d0a2b9537a4228aa241 = L.circleMarker(
+                [41.2167, -1.8667],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.675679513760686, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_0fbc308af91a55733e8ef87b1fe068c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ca3cc491150a2070b4fe6551ba45c09 = $(`<div id="html_9ca3cc491150a2070b4fe6551ba45c09" style="width: 100.0%; height: 100.0%;">Aragon_water (위도: 41.22, 경도: -1.87), 발전량 :7.80</div>`)[0];
+                popup_0fbc308af91a55733e8ef87b1fe068c7.setContent(html_9ca3cc491150a2070b4fe6551ba45c09);
+            
+        
+
+        circle_marker_0a215c5f1f809d0a2b9537a4228aa241.bindPopup(popup_0fbc308af91a55733e8ef87b1fe068c7)
+        ;
+
+        
+    
+    
+            var circle_marker_cbd23a3804141b729b831aa40101ec78 = L.circleMarker(
+                [43.3, -6.6167],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.407140219830157, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_9fdc932bdd549a33f486d2529e5f0eaf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a13c5c0fd7e38156279ec20a919f59e = $(`<div id="html_5a13c5c0fd7e38156279ec20a919f59e" style="width: 100.0%; height: 100.0%;">Asturias_water (위도: 43.30, 경도: -6.62), 발전량 :4.70</div>`)[0];
+                popup_9fdc932bdd549a33f486d2529e5f0eaf.setContent(html_5a13c5c0fd7e38156279ec20a919f59e);
+            
+        
+
+        circle_marker_cbd23a3804141b729b831aa40101ec78.bindPopup(popup_9fdc932bdd549a33f486d2529e5f0eaf)
+        ;
+
+        
+    
+    
+            var circle_marker_ef40dec4dee8d8cc388c47506e6cc97e = L.circleMarker(
+                [39.5667, -2.15],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.329177199011617, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_7a365a8ca32777d07742bd795c828742 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96dd99466eb0bdba172babd6807c9d7b = $(`<div id="html_96dd99466eb0bdba172babd6807c9d7b" style="width: 100.0%; height: 100.0%;">Castilla La Mancha_water (위도: 39.57, 경도: -2.15), 발전량 :3.80</div>`)[0];
+                popup_7a365a8ca32777d07742bd795c828742.setContent(html_96dd99466eb0bdba172babd6807c9d7b);
+            
+        
+
+        circle_marker_ef40dec4dee8d8cc388c47506e6cc97e.bindPopup(popup_7a365a8ca32777d07742bd795c828742)
+        ;
+
+        
+    
+    
+            var circle_marker_477e90a7e2ccfac383bbf494bca426d8 = L.circleMarker(
+                [39.3833, -0.7333],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.329177199011617, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_c55ba6f4e7f7a96305d183ce6f4710d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_529aa7315a8c8ea9b86b4a51d835ea12 = $(`<div id="html_529aa7315a8c8ea9b86b4a51d835ea12" style="width: 100.0%; height: 100.0%;">Comunidad Valenciana_water (위도: 39.38, 경도: -0.73), 발전량 :3.80</div>`)[0];
+                popup_c55ba6f4e7f7a96305d183ce6f4710d9.setContent(html_529aa7315a8c8ea9b86b4a51d835ea12);
+            
+        
+
+        circle_marker_477e90a7e2ccfac383bbf494bca426d8.bindPopup(popup_c55ba6f4e7f7a96305d183ce6f4710d9)
+        ;
+
+        
+    
+    
+            var circle_marker_b3d4bd20d5de6c520ba9c55d9490ad70 = L.circleMarker(
+                [37.95, -4.7833],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.32051464114289, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_3996b5e8e59698abfba1b8c7ec289240 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ea44d2a9527bd74c47b76537eedacf9 = $(`<div id="html_0ea44d2a9527bd74c47b76537eedacf9" style="width: 100.0%; height: 100.0%;">Andalucia_water (위도: 37.95, 경도: -4.78), 발전량 :3.70</div>`)[0];
+                popup_3996b5e8e59698abfba1b8c7ec289240.setContent(html_0ea44d2a9527bd74c47b76537eedacf9);
+            
+        
+
+        circle_marker_b3d4bd20d5de6c520ba9c55d9490ad70.bindPopup(popup_3996b5e8e59698abfba1b8c7ec289240)
+        ;
+
+        
+    
+    
+            var circle_marker_0688397f6ba8b062d7b376ac4a394c0a = L.circleMarker(
+                [42.8167, -1.65],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.1212758101621745, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_d67e441717d80ad3b90d271e1a0a9096 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac60fcf50877e37aeb97ec81e72649d3 = $(`<div id="html_ac60fcf50877e37aeb97ec81e72649d3" style="width: 100.0%; height: 100.0%;">Navarra_water (위도: 42.82, 경도: -1.65), 발전량 :1.40</div>`)[0];
+                popup_d67e441717d80ad3b90d271e1a0a9096.setContent(html_ac60fcf50877e37aeb97ec81e72649d3);
+            
+        
+
+        circle_marker_0688397f6ba8b062d7b376ac4a394c0a.bindPopup(popup_d67e441717d80ad3b90d271e1a0a9096)
+        ;
+
+        
+    
+    
+            var circle_marker_ac5317a87f1c79f07e9db820643fad7a = L.circleMarker(
+                [43.2, -2.4833],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.086625578687268, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_51d5488fe32762a2f0f921f1a4e207bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78d23104e3e0334fbe7aa18eb592d64c = $(`<div id="html_78d23104e3e0334fbe7aa18eb592d64c" style="width: 100.0%; height: 100.0%;">País Vasco_water (위도: 43.20, 경도: -2.48), 발전량 :1.00</div>`)[0];
+                popup_51d5488fe32762a2f0f921f1a4e207bb.setContent(html_78d23104e3e0334fbe7aa18eb592d64c);
+            
+        
+
+        circle_marker_ac5317a87f1c79f07e9db820643fad7a.bindPopup(popup_51d5488fe32762a2f0f921f1a4e207bb)
+        ;
+
+        
+    
+    
+            var circle_marker_c9edda81b113e566c8479922c3f98a4e = L.circleMarker(
+                [40.85, -3.95],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.519753472123605, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_7368fa3996b1e19d4ca9db113b860dc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74a2abafbdcd6437bc7e16f6151c3416 = $(`<div id="html_74a2abafbdcd6437bc7e16f6151c3416" style="width: 100.0%; height: 100.0%;">Madrid_water (위도: 40.85, 경도: -3.95), 발전량 :6.00</div>`)[0];
+                popup_7368fa3996b1e19d4ca9db113b860dc4.setContent(html_74a2abafbdcd6437bc7e16f6151c3416);
+            
+        
+
+        circle_marker_c9edda81b113e566c8479922c3f98a4e.bindPopup(popup_7368fa3996b1e19d4ca9db113b860dc4)
+        ;
+
+        
+    
+    
+            var circle_marker_c30deb2a260613d3530844142ccb2f93 = L.circleMarker(
+                [42.946389, -4.018611],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.051975347212361, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_dfcb74a0e23daa0438843da822f92768 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_530544b8a0c3a85c0a92dce453fe3af9 = $(`<div id="html_530544b8a0c3a85c0a92dce453fe3af9" style="width: 100.0%; height: 100.0%;">Cantabria_water (위도: 42.95, 경도: -4.02), 발전량 :0.60</div>`)[0];
+                popup_dfcb74a0e23daa0438843da822f92768.setContent(html_530544b8a0c3a85c0a92dce453fe3af9);
+            
+        
+
+        circle_marker_c30deb2a260613d3530844142ccb2f93.bindPopup(popup_dfcb74a0e23daa0438843da822f92768)
+        ;
+
+        
+    
+    
+            var circle_marker_c8aa697c75afebae34c1e5f8e1a44b2a = L.circleMarker(
+                [42.1667, -2.4833],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.02598767360618, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_2b6e248f82ea6fc118b651d0a0ea8b49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68e4e8406e55ee47c0e1dbed5c3ce25a = $(`<div id="html_68e4e8406e55ee47c0e1dbed5c3ce25a" style="width: 100.0%; height: 100.0%;">La Rioja_water (위도: 42.17, 경도: -2.48), 발전량 :0.30</div>`)[0];
+                popup_2b6e248f82ea6fc118b651d0a0ea8b49.setContent(html_68e4e8406e55ee47c0e1dbed5c3ce25a);
+            
+        
+
+        circle_marker_c8aa697c75afebae34c1e5f8e1a44b2a.bindPopup(popup_2b6e248f82ea6fc118b651d0a0ea8b49)
+        ;
+
+        
+    
+    
+            var circle_marker_e228d0a8797bd37e3376755ad181abe0 = L.circleMarker(
+                [37.9833, -1.1333],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.017325115737454, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_5b4d3d947bffa0c09f992446f810d435 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5951146c2109685fed63e3e9a23783e = $(`<div id="html_d5951146c2109685fed63e3e9a23783e" style="width: 100.0%; height: 100.0%;">Murcia_water (위도: 37.98, 경도: -1.13), 발전량 :0.20</div>`)[0];
+                popup_5b4d3d947bffa0c09f992446f810d435.setContent(html_d5951146c2109685fed63e3e9a23783e);
+            
+        
+
+        circle_marker_e228d0a8797bd37e3376755ad181abe0.bindPopup(popup_5b4d3d947bffa0c09f992446f810d435)
+        ;
+
+        
+    
+    
+            var circle_marker_cca39366d7219d0d8d491cc0f475a2ff = L.circleMarker(
+                [28.3333, -16.3167],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": false, "weight": 3}
+            ).addTo(map_3819388cf43076cf942be2b23c5a04b5);
+        
+    
+        var popup_297c1a32d73efdf2d49fd038dee64f69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f5a47b282e6565152278303d5b7444f = $(`<div id="html_0f5a47b282e6565152278303d5b7444f" style="width: 100.0%; height: 100.0%;">Islas Canarias_water (위도: 28.33, 경도: -16.32), 발전량 :0.00</div>`)[0];
+                popup_297c1a32d73efdf2d49fd038dee64f69.setContent(html_0f5a47b282e6565152278303d5b7444f);
+            
+        
+
+        circle_marker_cca39366d7219d0d8d491cc0f475a2ff.bindPopup(popup_297c1a32d73efdf2d49fd038dee64f69)
+        ;
+
+        
+    
+</script>
+</html>
