@@ -3,3 +3,4 @@
 
 ## Spain-Power-Grid
 file:///C:/Users/hoyej/KENTECH/Network%20Science/spain_power_grid_REMOVE_NODE_networkx.html
+![Uploading image.png…]()
